@@ -1,0 +1,8 @@
+{
+  "name": "gravitational-aura-engine",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "gravitational-aura-engine": "./index.js"
+  }
+}
