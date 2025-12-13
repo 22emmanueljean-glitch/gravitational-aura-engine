@@ -4,5 +4,8 @@
   "type": "module",
   "bin": {
     "gravitational-aura-engine": "./index.js"
+  },
+  "scripts": {
+    "test": "node test/basic.test.js"
   }
 }
